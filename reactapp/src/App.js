@@ -3,7 +3,7 @@ import PropertyList from "./components/PropertyList";
 import PropertyDetail from "./components/PropertyDetail";
 import PropertyFilter from "./components/PropertyFilter";
 import { fetchAllProperties, fetchPropertyById, filterProperties } from "./utils/api";
-
+import "./App.css";
 const App = () => {
   const [properties, setProperties] = useState([]);
   const [selectedProperty, setSelectedProperty] = useState(null);
